@@ -3,7 +3,7 @@
 
 package:
   name: r-ggthemes
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3027f347541a7cd77d72af688c85d24c863814758e4e3d4dfa0a0642ed0c104f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
