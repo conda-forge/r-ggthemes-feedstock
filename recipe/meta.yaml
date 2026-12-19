@@ -1,18 +1,18 @@
-{% set version = "7.0.0" %}
+{% set version = "8.0.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-ggthemes
-  version: '{{ version|replace("-", "_") }}'
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/ggthemes_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/ggthemes/ggthemes_{{ version }}.tar.gz
-  sha256: 3027f347541a7cd77d72af688c85d24c863814758e4e3d4dfa0a0642ed0c104f
+  sha256: 38904dac8a2f93a2d51e8248be469d7a4ddc0c25496dcb8d465784d732e857d2
 
 build:
-  number: 1
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
